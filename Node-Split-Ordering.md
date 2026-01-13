@@ -1,4 +1,6 @@
-I didn't immediately find in [the paper](https://arxiv.org/pdf/2508.18475) how the 32 child nodes are ordered in the case of `split = 32`. The following python script made it pretty easy to see what's going on:
+I didn't immediately find in [the paper](https://arxiv.org/pdf/2508.18475) how the 32 child nodes are ordered in the case of `split = 6`. The paper says "all five intervals are split in half" and "if split = 6 then all intervals are halved resulting in nrChildren = 2^5 = 32.".
+
+However, the following python script made it pretty easy to see what's going on:
 
 ```python
 import pandas as pd
